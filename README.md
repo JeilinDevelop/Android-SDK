@@ -28,7 +28,7 @@ JxCamera SDK 是一个用于连接和控制智能相机的 Android 开发工具�
 
 ```gradle
 dependencies {
-    implementation("cn.com.jeilintech.sdk:jxcamera-sdk:1.0.1")
+    implementation("cn.com.jeilintech.sdk:jxcamera-sdk:1.0.2")
 }
 ```
 
