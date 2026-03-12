@@ -28,7 +28,7 @@ JxCamera SDK 是一个用于连接和控制智能相机的 Android 开发工具�
 
 ```gradle
 dependencies {
-    implementation("cn.com.jeilintech.sdk:jxcamera-sdk:1.0.2")
+    implementation("cn.com.jeilintech.sdk:jxcamera-sdk:1.0.3")
 }
 ```
 
@@ -349,6 +349,8 @@ lifecycleScope.launch(Dispatchers.IO) {
 | `setCameraConnectListener(listener)` | 设置相机连接监听器     |
 | `getBaseUrl`                         | 获取相机 HTTP 基础 URL |
 | `getMjpegUrl()`                      | 获取 MJPEG 视频流 URL  |
+| `getFileThumbUrl()`                  | 获取文件缩略图URL      |
+| `getFileDownloadUrl()`               | 获取文件下载URL        |
 
 ### 4.2 JxCommunicator 主要方法
 
@@ -363,8 +365,7 @@ lifecycleScope.launch(Dispatchers.IO) {
 | `getFilePage(page, type, size)` | `FileResult`            | 获取文件列表                               |
 | `delete(fid: String)`           | `BaseResult`            | 删除文件                                   |
 | `downloadFile(url, path)`       | `File`                  | 下载文件                                   |
-| `openWifi()`                    | `BaseResult`            | 打开相机 WiFi                              |
-| `closeWifi()`                   | `BaseResult`            | 关闭相机 WiFi                              |
+| `setTimeDate()`                 | `BaseResult`            | 设置时间                                   |
 | `setAtName(name: String)`       | `BaseResult`            | 设置设备名称                               |
 
 ### 4.3 配置类
