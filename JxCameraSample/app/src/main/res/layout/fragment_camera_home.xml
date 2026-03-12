@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <com.hjq.bar.TitleBar
+        android:id="@+id/title_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:leftIcon="@null"
+        app:title="相机"
+        app:titleStyle="bold" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/black"
+        android:minHeight="180dp">
+
+        <LinearLayout
+            android:id="@+id/mjpeg_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <cn.com.jeilintech.sdk.widget.MjpegView
+                android:id="@+id/mjpegview"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:background="#000" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/no_camera_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Camera WiFi\nNot Connected"
+                android:textColor="@color/white"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <com.hjq.shape.view.ShapeTextView
+                android:id="@+id/wifi_connect_btn"
+                android:layout_width="wrap_content"
+                android:layout_height="25dp"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:paddingHorizontal="10dp"
+                android:text="连接相机"
+                android:textColor="@color/white"
+                android:textSize="12sp"
+                android:visibility="gone"
+                app:shape_radius="12dp"
+                app:shape_strokeColor="@color/white"
+                app:shape_strokeSize="1dp" />
+        </LinearLayout>
+
+        <ProgressBar
+            android:id="@+id/progressbar"
+            style="@android:style/Widget.ProgressBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:layout_gravity="center"
+            android:progress="50"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:id="@+id/bar_battery_ll"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:visibility="visible">
+
+            <ImageView
+                android:id="@+id/battery_level_iv"
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                android:layout_marginLeft="5dp"
+                android:src="@drawable/icon_battery_state_0"
+                app:tint="@color/common_accent_color" />
+
+            <ImageView
+                android:id="@+id/chargeing_iv"
+                android:layout_width="wrap_content"
+                android:layout_height="12dp"
+                android:layout_marginLeft="5dp"
+                android:src="@drawable/icon_charge"
+                android:visibility="invisible"
+                app:tint="@color/black" />
+        </LinearLayout>
+    </RelativeLayout>
+
+
+    <LinearLayout
+        android:id="@+id/record_time_ll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/record_time_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            tools:text="00:00" />
+    </LinearLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="50dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignTop="@+id/remote_record_iv"
+            android:layout_alignBottom="@+id/remote_record_iv"
+            android:layout_centerVertical="true"
+            android:layout_toLeftOf="@+id/remote_record_iv"
+            android:gravity="center">
+
+            <com.hjq.shape.view.ShapeImageView
+                android:id="@+id/remote_photo_iv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:src="@drawable/icon_photo" />
+        </LinearLayout>
+
+        <com.hjq.shape.view.ShapeImageView
+            android:id="@+id/remote_record_iv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:src="@drawable/icon_recod_start" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignTop="@+id/remote_record_iv"
+            android:layout_alignBottom="@+id/remote_record_iv"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:layout_toRightOf="@+id/remote_record_iv"
+            android:gravity="center">
+
+            <com.hjq.shape.view.ShapeImageView
+                android:id="@+id/remote_video_iv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:src="@drawable/icon_recod" />
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

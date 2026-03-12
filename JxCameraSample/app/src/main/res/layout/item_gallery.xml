@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#B3000000">
+
+
+    <ImageView
+        android:id="@+id/thumb_iv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:adjustViewBounds="true"
+        android:minHeight="80dp"
+        android:scaleType="centerCrop"
+        tools:src="@drawable/image_loading_ic" />
+
+    <com.hjq.shape.view.ShapeTextView
+        android:id="@+id/size_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="right|bottom"
+        android:paddingHorizontal="3dp"
+        android:paddingVertical="2dp"
+        android:text="0.00MB"
+        android:textColor="@color/white"
+        android:textSize="13sp"
+        app:shape_radius="2dp"
+        app:shape_solidColor="#4D000000" />
+
+    <ImageView
+        android:id="@+id/video_play_iv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:src="@drawable/icon_play"
+        android:visibility="gone" />
+</FrameLayout>

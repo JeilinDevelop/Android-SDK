@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">JxCameraSample</string>
+
+    <string name="camera_nav_index">Camera</string>
+    <string name="camera_nav_gellery">Gallery</string>
+    <string name="camera_nav_setting">Settings</string>
+</resources>
